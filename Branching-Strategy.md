@@ -41,7 +41,7 @@ deployed together.
 
 [Learn more](MailObjects-Branching-Strategy-Release-Deployment.md)
 
-<img width="2550" height="1650" alt="image" src="https://github.com/user-attachments/assets/c20a05e2-a88c-4ebc-9a49-d61dbc0027fa" />
+![Branching Strategies](https://github.com/user-attachments/assets/c20a05e2-a88c-4ebc-9a49-d61dbc0027fa)
 
 ## Branch Naming
 
