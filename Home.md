@@ -1,6 +1,9 @@
+### Useful documents
+* [Common Principles](https://github.com/Avenerix/.github/wiki/Common-Principles)
+
 ### Source Code Branching Strategy
-* [About Branching Strategy](pages/MailObjects-Branching-Strategy.md)
-* [Continuous Deployment](pages/MailObjects-Branching-Strategy-Continuous-Deployment.md)
-* [Release Deployment](pages/MailObjects-Branching-Strategy-Release-Deployment.md)
-* [Anti-Patterns](pages/MailObjects-Branching-Strategy-Antipatterns.md)
-* [Migrate a legacy project](pages/MailObjects-Branching-Strategy-Migration.md)
+* [About Branching Strategy](https://github.com/Avenerix/.github/wiki/Branching-Strategy)
+* [Continuous Deployment](https://github.com/Avenerix/.github/wiki/Continuous-Deployment)
+* [Release Deployment](https://github.com/Avenerix/.github/wiki/Release-Deployment)
+* [Anti-Patterns](https://github.com/Avenerix/.github/wiki/Anti%E2%80%90Patterns)
+* [Migrate a legacy project](https://github.com/Avenerix/.github/wiki/Migration)
